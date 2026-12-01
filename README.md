@@ -15,7 +15,7 @@ Busco seguir creciendo en entornos de innovación, contribuyendo al desarrollo d
 
   Desarrollo del home banking de un banco paraguayo, con enfoque en escalabilidad, mantenibilidad y experiencia de usuario. Participé en la implementación de micro frontends y BFF, junto con la construcción de interfaces con Material UI y la optimización del rendimiento del producto.
 
-  **Stack principal:** Next.js, Fastify y TypeScript.  
+  **Stack principal:** Next.js, Node.js, Fastify y TypeScript.  
   **Enfoque:** micro frontends, BFF y experiencia de usuario.
 
 - **2021 – 2023**  
@@ -23,7 +23,7 @@ Busco seguir creciendo en entornos de innovación, contribuyendo al desarrollo d
 
   Desarrollo full stack para distintos proyectos en EE. UU., participando en el diseño, la arquitectura y la implementación de soluciones con foco en calidad y mantenibilidad. Colaboré con equipos internacionales y aseguré la robustez del software mediante pruebas unitarias con Jest.
 
-  **Stack principal:** React, Node.js, MongoDB y TypeScript.  
+  **Stack principal:** React, Node.js, MongoDB, GraphQL y TypeScript.  
   **Enfoque:** arquitectura de software, desarrollo full stack y trabajo remoto internacional.
 
 - **2019 – 2021**  
